@@ -53,10 +53,10 @@ The notebook includes visual analysis such as:
 ```text
 Air-Quality-Prediction/
 ├── Air_Quality_Prediction.ipynb   # Complete analysis and model comparison
-├── air_quality_model_results.csv  # Exported model evaluation metrics
-├── city_day.csv.zip               # Original compressed dataset
-├── city_day.csv/
-│   └── city_day.csv               # Extracted dataset
+├── data/
+│   └── city_day.csv               # Dataset used for analysis
+├── results/
+│   └── air_quality_model_results.csv # Exported model evaluation metrics
 └── README.md                      # Project documentation
 ```
 
@@ -65,7 +65,7 @@ Air-Quality-Prediction/
 1. Clone or download this repository.
 2. Open `Air_Quality_Prediction.ipynb` in Google Colab or Jupyter Notebook.
 3. If running locally, install the libraries used in the notebook (including pandas, NumPy, Matplotlib, Seaborn and scikit-learn).
-4. Make sure the dataset path in the notebook points to the extracted `city_day.csv` file.
+4. Make sure the notebook reads the dataset from `data/city_day.csv` when running locally. In Google Colab, upload the CSV or mount the folder and update the path accordingly.
 5. Run the notebook cells in order to reproduce the analysis and model evaluation.
 
 ## Important note
